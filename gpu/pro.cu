@@ -276,7 +276,7 @@ __device__ inline unsigned int smid(){
 }
 #endif
 
-#ifdef XCPU
+#if defined(XCPU) || defined(DTMN)
 #define XINC i+=eidx
 #define XIDX e.gridDim*blockDim.x
 #else
